@@ -1,5 +1,6 @@
 # Mediaconvertor
 Video to MP3 Convertor  Skill
+![image alt](https://github.com/sandippradhan063/Mediaconvertor/blob/b589d26102f2336d2c44552a7a1663f773424f9d/poster_media_converter.png)
 Tapai ko media-converter skill ready cha. File ma "Save skill" button aaucha, tyo thichera install garnus.
 
 Yo skill le ke garcha:
